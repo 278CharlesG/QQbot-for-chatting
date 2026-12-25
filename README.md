@@ -27,6 +27,11 @@ This is an intelligent QQ chatbot powered by Ollama (Local or Cloud-based Large 
 
 ---
 
+## web_auto_answer
+this is a program where you can use your automatic ai to chat in the web, without any extra module by just using ollama 
+
+
+
 ## How To Start
 
 ### 1. Prerequisites

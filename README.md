@@ -44,4 +44,6 @@ git clone https://github.com/yunjiege2-debug/QQbot-for-chatting-
 pip install -r requirements.txt
 
 # Run the bot
-python main.py
+python main.py   
+
+
